@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NBA - Estatísticas e Mídia</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="icon" type="image/png" href="../img/favicon.png">
+</head>
+
+<body id="topo">
+
+<header>
+    <h1>Estatísticas e Conteúdos da NBA</h1>
+    <p>Tabelas e formulário interativo</p>
+</header>
+
+<nav>
+    <a href="../index.html">Início</a>
+    <a href="galeria.html">Galeria</a>
+    <a href="estatisticas.html">Estatísticas</a>
+    <a href="historia.html">História</a>
+    <a href="curiosidades.html">Curiosidades</a>
+    <a href="#formulario">Formulário</a>
+</nav>
+
+<div class="banner">
+    <h2>Dados, Mídia e Informações da NBA</h2>
+</div>
+
+<main>
+
+    <section>
+        <h2>Tabela 1 - Times com Mais Títulos</h2>
+
+        <table>
+            <tr>
+                <th>Time</th>
+                <th>Títulos</th>
+                <th>Conferência</th>
+            </tr>
+            <tr>
+                <td>Boston Celtics</td>
+                <td>17</td>
+                <td>Leste</td>
+            </tr>
+            <tr>
+                <td>Los Angeles Lakers</td>
+                <td>17</td>
+                <td>Oeste</td>
+            </tr>
+            <tr>
+                <td>Golden State Warriors</td>
+                <td>7</td>
+                <td>Oeste</td>
+            </tr>
+            <tr>
+                <td>Chicago Bulls</td>
+                <td>6</td>
+                <td>Leste</td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>Tabela 2 - Comparação de Jogadores</h2>
+
+        <table>
+            <tr>
+                <th>Jogador</th>
+                <th>Pontos por jogo</th>
+                <th>Rebotes</th>
+                <th>Assistências</th>
+            </tr>
+            <tr>
+                <td>Michael Jordan</td>
+                <td>30.1</td>
+                <td>6.2</td>
+                <td>5.3</td>
+            </tr>
+            <tr>
+                <td>LeBron James</td>
+                <td>27.1</td>
+                <td>7.5</td>
+                <td>7.4</td>
+            </tr>
+            <tr>
+                <td>Stephen Curry</td>
+                <td>24.8</td>
+                <td>4.7</td>
+                <td>6.4</td>
+            </tr>
+            <tr>
+                <td>Kobe Bryant</td>
+                <td>25.0</td>
+                <td>5.2</td>
+                <td>4.7</td>
+            </tr>
+        </table>
+        <br><br>
+    </section>
+
+    <section id="formulario">
+        <h2>Formulário - Pesquisa sobre NBA</h2>
+
+        <form action="#" method="post">
+
+            <fieldset>
+                <legend>Dados Pessoais</legend>
+
+                <label for="nome">Nome:</label><br>
+                <input type="text" id="nome" name="nome" required><br><br>
+
+                <label for="email">Email:</label><br>
+                <input type="email" id="email" name="email" required><br><br>
+
+                <label for="idade">Idade:</label><br>
+                <input type="number" id="idade" name="idade" min="10" max="99" required><br><br>
+            </fieldset>
+
+            <fieldset>
+                <legend>Preferências NBA</legend>
+
+                <label for="time">Time favorito:</label><br>
+                <select id="time" name="time" required>
+                    <option value="">Selecione</option>
+                    <option value="lakers">Lakers</option>
+                    <option value="celtics">Celtics</option>
+                    <option value="warriors">Warriors</option>
+                    <option value="bulls">Bulls</option>
+                    <option value="heat">Heat</option>
+                </select>
+
+                <br><br>
+
+                <label>Posição favorita:</label><br>
+                <input type="radio" name="posicao" value="armador" required> Armador<br>
+                <input type="radio" name="posicao" value="ala"> Ala<br>
+                <input type="radio" name="posicao" value="pivo"> Pivô<br>
+
+                <br>
+
+                <label>O que você mais gosta na NBA?</label><br>
+                <input type="checkbox" name="gosta" value="enterradas" required> Enterradas<br>
+                <input type="checkbox" name="gosta" value="tres"> Arremessos de 3<br>
+                <input type="checkbox" name="gosta" value="defesa"> Defesa<br>
+                <input type="checkbox" name="gosta" value="rivalidades"> Rivalidades<br>
+
+                <br><br>
+
+                <label>Você acompanha os playoffs?</label><br>
+                <input type="radio" name="playoffs" value="sim" required> Sim<br>
+                <input type="radio" name="playoffs" value="nao"> Não<br>
+
+                <br>
+
+                <label>Qual era você prefere?</label><br>
+                <input type="checkbox" name="era" value="anos90"> Anos 90<br>
+                <input type="checkbox" name="era" value="anos2000"> Anos 2000<br>
+                <input type="checkbox" name="era" value="atual"> Atual<br>
+
+                <br><br>
+
+                <label for="comentario">Comentário sobre a NBA:</label><br>
+                <textarea id="comentario" name="comentario" rows="4" cols="40" required></textarea>
+            </fieldset>
+
+            <button type="submit">Enviar</button>
+            <button type="reset">Resetar</button>
+
+        </form>
+
+        <p style="text-align:center; margin-top: 20px;">
+            <a class="btn" href="#topo">Voltar ao topo</a>
+        </p>
+    </section>
+
+</main>
+
+<footer>
+    <p>NBA&copy; | Com Sofrimento</p>
+</footer>
+
+</body>
+</html>

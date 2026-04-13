@@ -1,0 +1,235 @@
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #0b0f1a;
+    color: white;
+    line-height: 1.7;
+}
+
+header {
+    background: linear-gradient(90deg, #111827, #0b0f1a);
+    padding: 25px;
+    text-align: center;
+    border-bottom: 4px solid #f59e0b;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 42px;
+    color: #f59e0b;
+    letter-spacing: 1px;
+}
+
+header p {
+    margin: 8px 0;
+    font-size: 16px;
+    color: #d1d5db;
+}
+
+nav {
+    background-color: #1f2937;
+    padding: 15px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    border-bottom: 2px solid #f59e0b;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+    font-weight: bold;
+    padding: 10px 14px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: #f59e0b;
+    color: black;
+}
+
+.banner {
+    background-image: url("../img/nba-banner.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 320px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-shadow: 2px 2px 6px black;
+}
+
+.banner h2 {
+    font-size: 45px;
+    background: rgba(0,0,0,0.7);
+    padding: 18px;
+    border-radius: 15px;
+    border: 2px solid #f59e0b;
+}
+
+main {
+    padding: 30px;
+    max-width: 1150px;
+    margin: auto;
+}
+
+section {
+    background: #111827;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 18px;
+    border-left: 6px solid #f59e0b;
+    box-shadow: 0px 0px 12px rgba(0,0,0,0.6);
+}
+
+h2, h3 {
+    text-align: center;
+    color: #f59e0b;
+}
+
+p {
+    color: #e5e7eb;
+    font-size: 16px;
+}
+
+.destaque {
+    color: #f59e0b;
+    font-weight: bold;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.card {
+    background: #1f2937;
+    padding: 18px;
+    border-radius: 15px;
+    text-align: center;
+    border: 2px solid transparent;
+    transition: 0.3s;
+}
+
+.card:hover {
+    border: 2px solid #f59e0b;
+    transform: scale(1.03);
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 10px;
+}
+
+ul, ol, dl {
+    background: #1f2937;
+    padding: 15px;
+    border-radius: 12px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+table th {
+    background-color: #f59e0b;
+    color: black;
+    padding: 12px;
+}
+
+table td {
+    border: 1px solid white;
+    padding: 12px;
+    text-align: center;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 18px;
+    background: #f59e0b;
+    color: black;
+    text-decoration: none;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: white;
+    transform: scale(1.05);
+}
+
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+form {
+    background: #1f2937;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+fieldset {
+    border: 2px solid #f59e0b;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+}
+
+legend {
+    color: #f59e0b;
+    font-weight: bold;
+}
+
+button {
+    background: #f59e0b;
+    border: none;
+    padding: 12px 18px;
+    font-weight: bold;
+    border-radius: 10px;
+    cursor: pointer;
+    margin: 5px;
+}
+
+button:hover {
+    background: white;
+    color: black;
+}
+
+footer {
+    text-align: center;
+    background: #1f2937;
+    padding: 15px;
+    margin-top: 20px;
+    border-top: 3px solid #f59e0b;
+    color: #d1d5db;
+}
+
+/* Responsivo */
+@media (max-width: 900px) {
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .galeria {
+        grid-template-columns: 1fr;
+    }
+
+    .banner h2 {
+        font-size: 28px;
+        text-align: center;
+    }
+}
